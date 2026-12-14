@@ -1,0 +1,53 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Credentials
+.env
+
+# Spark runtime files
+spark-warehouse/
+metastore_db/
+spark-events/
+
+# Application logs
+*.log
+# Additional Python artifacts
+*.pyo
+.pytest_cache/
+
+# Additional data files
+*.parquet
+*.csv
+*.zip
+
+# Environment credentials
+.env.*
+!.env.example
+
+# Hadoop and temporary artifacts
+tmp/
+*.class
+*.jar
+
+# Local IDE configuration
+.vscode/
+
+# Preserve dataset directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
